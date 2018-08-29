@@ -13,7 +13,7 @@
 ## Registration and login
 **As a** Cleancoders Openchat user:
 
-* **I want to** register a user account
+* **I want to** register a user account and log in with it
 * **So that** my friends can post messages too.
 
 ***
