@@ -22,7 +22,7 @@
 * **So that** I can see what my friends are saying.
 
 ## Following and wall
-** As a** Cleancoders OpenChat user:
+**As a** Cleancoders OpenChat user:
 
 * **I want to** follow other users
 * **So that** I don't have to search for them every time.
